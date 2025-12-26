@@ -1,0 +1,88 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* Fundo */
+body {
+  min-height: 100vh;
+  background-image: url("https://iili.io/fMhK9e9.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Overlay escuro */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 0;
+}
+
+/* Card principal */
+.container {
+  position: relative;
+  z-index: 1;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 30px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  color: #fff;
+}
+
+/* Avatar */
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+/* Texto */
+h1 {
+  font-size: 1.6rem;
+  margin-bottom: 5px;
+}
+
+.bio {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  margin-bottom: 25px;
+}
+
+/* Links */
+.links a {
+  display: block;
+  text-decoration: none;
+  color: #fff;
+  background: rgba(255,255,255,0.15);
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.links a:hover {
+  background: #fff;
+  color: #000;
+  transform: scale(1.03);
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.4rem;
+  }
+}
